@@ -1,8 +1,10 @@
 👋
 
-Welkom op mijn de wiki van Calvin!
+# Welkom op mijn de wiki van Calvin!
 
-# Later nog weghalen
+<hr>
+
+### Later nog weghalen
 
 This is an example wiki for blok tech. This is **not a template** but more of a blueprint. It will get you up and running quickly with the minimum requirements for your documentation but don't take it _as is_. Add more topics and pages once you get going.
 
